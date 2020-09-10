@@ -8,4 +8,5 @@
 - Merging of batches for the same tool
 - Merging across different tools
 - Implement PE/SR/DoC/BAF test
+- Annotate VCF files with matrices
 - Analysis of PE/SR/DoC/BAF matrices
